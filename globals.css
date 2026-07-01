@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #07050c;
+  color: #f3f0fa;
+  font-feature-settings: "ss01" on, "cv01" on;
+}
+
+::selection {
+  background: #b347ff;
+  color: #07050c;
+}
+
+/* اسکرول‌بار سفارشی برای حس تکنولوژیک‌تر */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #07050c;
+}
+::-webkit-scrollbar-thumb {
+  background: #3a2159;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b347ff;
+}
+
+/* کلاس متن گرادیانی نئون که در چند بخش استفاده می‌شود */
+.text-gradient-neon {
+  background: linear-gradient(90deg, #b347ff 0%, #ff9df0 50%, #ffc629 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* پس‌زمینه شبکه‌ی مداری (circuit grid) */
+.bg-circuit {
+  background-image:
+    linear-gradient(rgba(179, 71, 255, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(179, 71, 255, 0.12) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* حالت کاهش موشن برای کاربرانی که در تنظیمات سیستم آن را فعال کرده‌اند */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
